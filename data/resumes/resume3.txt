@@ -1,0 +1,3 @@
+Amit Kumar
+Skills: Python, React, AWS
+Experience: 2 years full stack developer
